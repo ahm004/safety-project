@@ -1,0 +1,3 @@
+# Netlify and Cloudflare Pages: send every address to the app, so refreshing /about or opening a shared
+# product link works. Real files (images, PDFs) are served first.
+/*    /index.html   200

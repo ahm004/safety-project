@@ -1,0 +1,10 @@
+Big Shoulders Display and Figtree
+=================================
+
+Both fonts are open-source and licensed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org). The OFL allows the fonts to be used, embedded in websites
+(including commercial ones) and redistributed with the site.
+
+The files here are the variable woff2 versions downloaded from Google Fonts
+(https://fonts.google.com/specimen/Big+Shoulders+Display and https://fonts.google.com/specimen/Figtree).
+Subsets: latin and latin-ext.

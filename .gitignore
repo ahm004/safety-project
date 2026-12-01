@@ -1,0 +1,15 @@
+# Installed packages: anyone can recreate them with "npm install"
+node_modules/
+
+# Build output: recreated with "npm run build"
+dist/
+
+# Local files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+!.env.example
